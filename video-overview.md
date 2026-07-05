@@ -1,8 +1,14 @@
-# Video overview
+# Download the video
 
 The repository overview video is an English-narrated MP4 generated from the wiki survey and repository evidence.
 
-## Download
+## Direct download
+
+[Download the English video overview MP4 directly](https://raw.githubusercontent.com/wiki/ddv1982/qa-scribe/overview.mp4)
+
+If your browser opens the file instead of saving it, use the browser's save action from that page.
+
+## Files
 
 | Asset | Link | Notes |
 | --- | --- | --- |
