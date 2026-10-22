@@ -6,7 +6,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
-QA Scribe is a local-first desktop testing notepad that helps testers capture a bounded testing Session and turn the raw material into structured Testware. The current application is a Rust/Tauri 2 desktop app with a React/Vite renderer, a Rust-owned SQLite store, and optional AI generation through already-authenticated local CLI tools.
+QA Scribe helps QA engineers capture testing evidence, create Findings or test cases, and copy useful output into their reporting tool. QA Scribe stores Notes and saved output locally. AI generation is optional; ordinary creation needs no AI account.
 
 ## What it does
 
@@ -27,6 +27,6 @@ QA Scribe collects Notes, Findings, Drafts, screenshots, logs, API responses, an
 - [Download the English video overview directly (MP4)](https://raw.githubusercontent.com/wiki/ddv1982/qa-scribe/overview.mp4).
 - [Video overview](video-overview.md) has the video download, captions, and source links.
 - [Architecture](overview--architecture.md) explains how the renderer, Tauri bridge, core service layer, SQLite, files, and provider CLIs connect.
-- [Getting started](overview--getting-started.md) lists install, run, build, and verification commands.
+- [Getting started](overview--getting-started.md) walks through installation, evidence capture, a Finding, Copy, and reopening saved work.
 - [Features](features.md) covers Sessions, rich records, managed attachments, AI-assisted Testware, and settings.
 - [Rust core](systems--rust-core.md) and [Frontend shell](systems--frontend-shell.md) are the main subsystem pages.
